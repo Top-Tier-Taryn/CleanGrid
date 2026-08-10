@@ -1,0 +1,33 @@
+"location": {
+"name": "Near Halsey St & Irvine Turner Blvd",
+"lat": 40.742123,
+"lng": -74.171055,
+"accuracyMeters": 12
+    {
+    "city": "Newark, NJ",
+    "generatedAt": "2026-08-10T00:00:00Z",
+    "center": { "lat": 40.735657, "lng": -74.172363 },
+    "radiusMeters": 2000,
+    "issues": [
+    {
+    "id": "ISSUE_0001",
+    "title": "Litter near sidewalk",
+    "category": "litter",
+    "litterType": "cigarette butts",
+    "description": "Scattered cigarette butts along the curb.",
+        "reports": [
+        {
+        "reportId": "RPT_77812",
+        "userId": "user_fake_17",
+        "timestamp": "2026-08-10T14:22:25Z",
+        "priority": "high",
+        "notes": "Noticed during a walk; multiple pieces."
+        }
+        ],
+        "priority": "high",
+        "timeStamp": "2026-08-10T14:22:25Z",
+        "image": {
+            "type": "placeholder",
+            "url": "https://example.com/fake_images/ISSUE_0001.jpg",
+            "caption": "Photo shows litter near sidewalk"
+            
