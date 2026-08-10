@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import MapKit
 
 struct NearbyView: View {
     var body: some View {
