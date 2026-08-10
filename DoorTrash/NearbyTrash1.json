@@ -1,33 +1,92 @@
-"location": {
-"name": "Near Halsey St & Irvine Turner Blvd",
-"lat": 40.742123,
-"lng": -74.171055,
-"accuracyMeters": 12
-    {
-    "city": "Newark, NJ",
-    "generatedAt": "2026-08-10T00:00:00Z",
-    "center": { "lat": 40.735657, "lng": -74.172363 },
-    "radiusMeters": 2000,
-    "issues": [
-    {
-    "id": "ISSUE_0001",
-    "title": "Litter near sidewalk",
-    "category": "litter",
-    "litterType": "cigarette butts",
-    "description": "Scattered cigarette butts along the curb.",
-        "reports": [
-        {
-        "reportId": "RPT_77812",
-        "userId": "user_fake_17",
-        "timestamp": "2026-08-10T14:22:25Z",
-        "priority": "high",
-        "notes": "Noticed during a walk; multiple pieces."
-        }
-        ],
-        "priority": "high",
-        "timeStamp": "2026-08-10T14:22:25Z",
-        "image": {
-            "type": "placeholder",
-            "url": "https://example.com/fake_images/ISSUE_0001.jpg",
-            "caption": "Photo shows litter near sidewalk"
-            
+[
+  {
+    "id": "a1b2c3d4-0001",
+    "latitude": 40.735657,
+    "longitude": -74.172366,
+    "timeReported": "2026-08-10T08:15:00Z",
+    "priority": "high",
+    "description": "Overflowing trash can spilling onto sidewalk near bus stop.",
+    "imageFilename": "trash_report_0001.jpg"
+  },
+  {
+    "id": "a1b2c3d4-0002",
+    "latitude": 40.741234,
+    "longitude": -74.178901,
+    "timeReported": "2026-08-10T09:02:00Z",
+    "priority": "medium",
+    "description": "Litter scattered across the grass in Weequahic Park.",
+    "imageFilename": "trash_report_0002.jpg"
+  },
+  {
+    "id": "a1b2c3d4-0003",
+    "latitude": 40.729876,
+    "longitude": -74.164532,
+    "timeReported": "2026-08-10T07:48:00Z",
+    "priority": "high",
+    "description": "Illegal dumping of furniture and construction debris on curb.",
+    "imageFilename": "trash_report_0003.jpg"
+  },
+  {
+    "id": "a1b2c3d4-0004",
+    "latitude": 40.747812,
+    "longitude": -74.169044,
+    "timeReported": "2026-08-10T10:30:00Z",
+    "priority": "low",
+    "description": "Small amount of litter near a park bench, mostly food wrappers.",
+    "imageFilename": "trash_report_0004.jpg"
+  },
+  {
+    "id": "a1b2c3d4-0005",
+    "latitude": 40.732145,
+    "longitude": -74.181209,
+    "timeReported": "2026-08-10T06:55:00Z",
+    "priority": "medium",
+    "description": "Broken public trash bin with garbage spilling out.",
+    "imageFilename": "trash_report_0005.jpg"
+  },
+  {
+    "id": "a1b2c3d4-0006",
+    "latitude": 40.744509,
+    "longitude": -74.176653,
+    "timeReported": "2026-08-10T11:12:00Z",
+    "priority": "high",
+    "description": "Missed garbage pickup, multiple bags piled on the sidewalk.",
+    "imageFilename": "trash_report_0006.jpg"
+  },
+  {
+    "id": "a1b2c3d4-0007",
+    "latitude": 40.726543,
+    "longitude": -74.174321,
+    "timeReported": "2026-08-10T09:40:00Z",
+    "priority": "low",
+    "description": "Animal waste left uncleaned on sidewalk near apartment entrance.",
+    "imageFilename": "trash_report_0007.jpg"
+  },
+  {
+    "id": "a1b2c3d4-0008",
+    "latitude": 40.738921,
+    "longitude": -74.185432,
+    "timeReported": "2026-08-10T12:05:00Z",
+    "priority": "medium",
+    "description": "Bulk furniture left on curb outside scheduled pickup day.",
+    "imageFilename": "trash_report_0008.jpg"
+  },
+  {
+    "id": "a1b2c3d4-0009",
+    "latitude": 40.751098,
+    "longitude": -74.171876,
+    "timeReported": "2026-08-10T08:58:00Z",
+    "priority": "high",
+    "description": "Broken glass scattered across the sidewalk near a bus stop.",
+    "imageFilename": "trash_report_0009.jpg"
+  },
+  {
+    "id": "a1b2c3d4-0010",
+    "latitude": 40.728765,
+    "longitude": -74.178012,
+    "timeReported": "2026-08-10T13:20:00Z",
+    "priority": "low",
+    "description": "Light littering along the fence line of a community garden.",
+    "imageFilename": "trash_report_0010.jpg"
+  }
+]
