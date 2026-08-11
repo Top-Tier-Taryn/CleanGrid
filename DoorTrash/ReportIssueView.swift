@@ -8,9 +8,12 @@
 import SwiftUI
 
 struct ReportIssueView: View {
+    
+    @State private var step: Int = 0
+    
     var body: some View {
         VStack(){
-            StepProgressHeader()
+            StepProgressHeader(step: step)
             CategorySection()
             DescriptionSection()
             LocationSection()
