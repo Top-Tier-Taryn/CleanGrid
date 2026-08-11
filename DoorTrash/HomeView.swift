@@ -9,7 +9,6 @@ import SwiftUI
 struct HomeView: View {
     var body: some View {
         VStack(spacing: 0) {
-            VStack {
                 Text("CleanGrid")
                     .font(.largeTitle)
                     .fontWeight(.bold)
@@ -37,6 +36,15 @@ struct HomeView: View {
                             Label("Nearby", systemImage: "mappin.and.ellipse")
                         }
                         .tag(1)
+                    
+                    // Report
+                    Text("Report")
+                        .font(.largeTitle)
+                        .foregroundColor(.black)
+                        .tabItem {
+                            Label("Report", systemImage: "plus.circle")
+                        }
+                        .tag(2)
 
                     // Activity
                     Text("Activity")
@@ -44,19 +52,20 @@ struct HomeView: View {
                         .tabItem {
                             Label("Activity", systemImage: "person.3")
                         }
-                        .tag(2)
+                        .tag(3)
 
                     // Profile (use your real ProfileView here)
                     ProfileView()
                         .tabItem {
                             Label("Profile", systemImage: "person.circle")
                         }
-                        .tag(3)
+                        .tag(4)
+                    
+                    
+                        }
                 }
             }
         }
-    }
-}
 
 #Preview {
     HomeView()

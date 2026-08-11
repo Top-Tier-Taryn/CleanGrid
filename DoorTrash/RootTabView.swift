@@ -10,20 +10,37 @@ import SwiftUI
 struct RootTabView: View {
     var body: some View {
         TabView {
-            NavigationStack { HomeView() }
-                .tabItem { Label("Home", systemImage: "house.fill") }
+            // Home
+            Text("Home")
+                .font(.largeTitle)
+                .tabItem {
+                    Label("Home", systemImage: "house.fill")
+                }
                 .tag(0)
-
-            NavigationStack { NearbyView() }
-                .tabItem { Label("Nearby", systemImage: "mappin.and.ellipse") }
+            
+            // Nearby
+            Text("Nearby")
+                .font(.largeTitle)
+                .tabItem {
+                    Label("Nearby", systemImage: "mappin.and.ellipse")
+                }
                 .tag(1)
-
-            NavigationStack { ActivityView() }
-                .tabItem { Label("Activity", systemImage: "person.3") }
+            
+            // Report
+            Text("Report")
+                .font(.largeTitle)
+                .foregroundColor(.black)
+                .tabItem {
+                    Label("Report", systemImage: "plus.circle")
+                }
                 .tag(2)
-
-            NavigationStack { ProfileView() }
-                .tabItem { Label("Profile", systemImage: "person.circle") }
+            
+            // Activity
+            Text("Activity")
+                .font(.largeTitle)
+                .tabItem {
+                    Label("Activity", systemImage: "person.3")
+                }
                 .tag(3)
         }
     }

@@ -1,16 +1,16 @@
-//
-//  NearbyView.swift
-//  DoorTrash
-//
-//  Created by admin on 8/5/26.
-//
-
 import SwiftUI
-import MapKit
 
 struct NearbyView: View {
+    private let reports = TrashReportLoader.load(filename: "NearbyTrash1")
+
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack(spacing: 0) {
+            MapView(reports: reports)
+                .frame(height: 400)
+
+            NearbyListView(reports: reports)
+        }
+        .ignoresSafeArea(edges: .top)
     }
 }
 
