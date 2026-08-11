@@ -48,25 +48,17 @@ struct NearbyView: View {
     
     var body: some View {
         Map(position: $cameraPosition) {
-            ForEach(reports, id: \.id) { report in
-                Marker(
+            ForEach(reports) { report in
+                Annotation(
                     report.description,
-                    coordinate: CLLocationCoordinate2D(latitude: report.latitude, longitude: report.longitude)
-                )
-                                MapAnnotation(
-                                    coordinate: CLLocationCoordinate2D(latitude: report.latitude,
-                                                                         longitude: report.longitude)
-                                ) {
-                                    ZStack {
-                                        Circle()
-                                            .fill(report.priority.color)
-                                            .frame(width: 32, height: 32)
-                                            .overlay(
-                                                Circle().stroke(.white, lineWidth: 2)
-                                            )
-                                    }
-                        }
+                    coordinate: CLLocationCoordinate2D(
+                        latitude: report.latitude,
+                        longitude: report.longitude
+                    )
+                ) {
+                    annotationView(for: report)
                 }
+            }
         }
         .mapStyle(.hybrid)
         .frame(height: 800)
