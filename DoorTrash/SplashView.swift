@@ -35,7 +35,7 @@ struct SplashView: View {
                         }
                         .transition(.opacity)
                     } else {
-                        NearbyView()
+                        RootTabView()
                             .transition(.opacity)
                 }
             }
