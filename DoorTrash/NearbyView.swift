@@ -12,6 +12,7 @@ struct NearbyView: View {
                 NearbyListView(reports: reports)
             }
             .ignoresSafeArea(edges: .top)
+            .toolbar(.hidden, for: .navigationBar)
         }
     }
 }

@@ -56,6 +56,7 @@ struct ClaimPickupView: View {
         }
         .navigationTitle("Claim Pickup")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar(.visible, for: .navigationBar)
     }
 
     private var reportedTime: String {
