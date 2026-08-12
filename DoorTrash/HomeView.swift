@@ -30,8 +30,7 @@ struct HomeView: View {
                         .tag(0)
 
                     // Nearby
-                    Text("Nearby")
-                        .font(.largeTitle)
+                    NearbyView()
                         .tabItem {
                             Label("Nearby", systemImage: "mappin.and.ellipse")
                         }
