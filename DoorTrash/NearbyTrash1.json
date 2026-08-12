@@ -5,8 +5,9 @@
     "longitude": -74.172366,
     "timeReported": "2026-08-10T08:15:00Z",
     "priority": "high",
+    "title": "Overflowing Trash Can",
     "description": "Overflowing trash can spilling onto sidewalk near bus stop.",
-    "imageFilename": "trash_report_0001.jpg"
+    "imageFilename": "overflowingTrash"
   },
   {
     "id": "a1b2c3d4-0002",
@@ -14,8 +15,9 @@
     "longitude": -74.178901,
     "timeReported": "2026-08-10T09:02:00Z",
     "priority": "medium",
+    "title": "Litter in the Park",
     "description": "Litter scattered across the grass in Weequahic Park.",
-    "imageFilename": "trash_report_0002.jpg"
+    "imageFilename": "litteringImages"
   },
   {
     "id": "a1b2c3d4-0003",
@@ -23,8 +25,9 @@
     "longitude": -74.164532,
     "timeReported": "2026-08-10T07:48:00Z",
     "priority": "high",
+    "title": "Illegal Dumping",
     "description": "Illegal dumping of furniture and construction debris on curb.",
-    "imageFilename": "trash_report_0003.jpg"
+    "imageFilename": "illegalDumping"
   },
   {
     "id": "a1b2c3d4-0004",
@@ -32,8 +35,9 @@
     "longitude": -74.169044,
     "timeReported": "2026-08-10T10:30:00Z",
     "priority": "low",
+    "title": "Litter Near Park Bench",
     "description": "Small amount of litter near a park bench, mostly food wrappers.",
-    "imageFilename": "trash_report_0004.jpg"
+    "imageFilename": "TrashInNJ1"
   },
   {
     "id": "a1b2c3d4-0005",
@@ -41,8 +45,9 @@
     "longitude": -74.181209,
     "timeReported": "2026-08-10T06:55:00Z",
     "priority": "medium",
+    "title": "Broken Trash Bin",
     "description": "Broken public trash bin with garbage spilling out.",
-    "imageFilename": "trash_report_0005.jpg"
+    "imageFilename": "TrashInNJ2"
   },
   {
     "id": "a1b2c3d4-0006",
@@ -50,8 +55,9 @@
     "longitude": -74.176653,
     "timeReported": "2026-08-10T11:12:00Z",
     "priority": "high",
+    "title": "Missed Garbage Pickup",
     "description": "Missed garbage pickup, multiple bags piled on the sidewalk.",
-    "imageFilename": "trash_report_0006.jpg"
+    "imageFilename": "TrashInNJ3"
   },
   {
     "id": "a1b2c3d4-0007",
@@ -59,8 +65,9 @@
     "longitude": -74.174321,
     "timeReported": "2026-08-10T09:40:00Z",
     "priority": "low",
+    "title": "Waste on Sidewalk",
     "description": "Animal waste left uncleaned on sidewalk near apartment entrance.",
-    "imageFilename": "trash_report_0007.jpg"
+    "imageFilename": "TrashInNJ4"
   },
   {
     "id": "a1b2c3d4-0008",
@@ -68,8 +75,9 @@
     "longitude": -74.185432,
     "timeReported": "2026-08-10T12:05:00Z",
     "priority": "medium",
+    "title": "Furniture on Curb",
     "description": "Bulk furniture left on curb outside scheduled pickup day.",
-    "imageFilename": "trash_report_0008.jpg"
+    "imageFilename": "illegalDumping"
   },
   {
     "id": "a1b2c3d4-0009",
@@ -77,8 +85,9 @@
     "longitude": -74.171876,
     "timeReported": "2026-08-10T08:58:00Z",
     "priority": "high",
+    "title": "Broken Glass",
     "description": "Broken glass scattered across the sidewalk near a bus stop.",
-    "imageFilename": "trash_report_0009.jpg"
+    "imageFilename": "TrashInNJ2"
   },
   {
     "id": "a1b2c3d4-0010",
@@ -86,7 +95,8 @@
     "longitude": -74.178012,
     "timeReported": "2026-08-10T13:20:00Z",
     "priority": "low",
+    "title": "Community Garden Litter",
     "description": "Light littering along the fence line of a community garden.",
-    "imageFilename": "trash_report_0010.jpg"
+    "imageFilename": "litteringImages"
   }
 ]
