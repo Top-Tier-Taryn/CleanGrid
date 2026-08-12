@@ -1,26 +1,31 @@
-//
-//  ReportIssueView.swift
-//  DoorTrash
-//
-//  Created by Dwight Jackson  on 8/11/26.
-//
-
 import SwiftUI
 
 struct ReportIssueView: View {
-    
     @State private var step: Int = 0
-    
+
     var body: some View {
-        VStack(){
+        VStack(spacing: 0) {
             StepProgressHeader(step: step)
-            CategorySection()
-            DescriptionSection()
-            LocationSection()
+                .padding(.vertical, 12)
+                .background(.background)
+
+            Divider()
+
+            ScrollView {
+                VStack(spacing: 24) {
+                    CategorySection()
+
+                    DescriptionSection()
+                        .padding(.horizontal)
+
+                    LocationSection()
+                        .padding(.horizontal)
+                }
+                .padding(.vertical, 20)
+            }
         }
     }
 }
-
 
 #Preview {
     ReportIssueView()

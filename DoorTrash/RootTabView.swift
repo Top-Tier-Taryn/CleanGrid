@@ -1,39 +1,33 @@
 import SwiftUI
 
 struct RootTabView: View {
-    @State private var selectedTab = 1
+    @State private var selectedTab = 0
 
     var body: some View {
         TabView(selection: $selectedTab) {
-            HomeView()
-                .tabItem {
-                    Label("Home", systemImage: "house.fill")
-                }
-                .tag(0)
-
             NearbyView()
                 .tabItem {
                     Label("Nearby", systemImage: "mappin.and.ellipse")
                 }
-                .tag(1)
+                .tag(0)
 
             ReportIssueView()
                 .tabItem {
                     Label("Report", systemImage: "plus.circle")
                 }
-                .tag(2)
+                .tag(1)
 
             ActivityView()
                 .tabItem {
                     Label("Activity", systemImage: "person.3")
                 }
-                .tag(3)
+                .tag(2)
 
             ProfileView()
                 .tabItem {
                     Label("Profile", systemImage: "person.circle")
                 }
-                .tag(4)
+                .tag(3)
         }
     }
 }
