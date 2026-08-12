@@ -4,13 +4,15 @@ struct NearbyView: View {
     private let reports = TrashReportLoader.load(filename: "NearbyTrash1")
 
     var body: some View {
-        VStack(spacing: 0) {
-            MapView(reports: reports)
-                .frame(height: 400)
+        NavigationStack {
+            VStack(spacing: 0) {
+                MapView(reports: reports)
+                    .frame(height: 400)
 
-            NearbyListView(reports: reports)
+                NearbyListView(reports: reports)
+            }
+            .ignoresSafeArea(edges: .top)
         }
-        .ignoresSafeArea(edges: .top)
     }
 }
 

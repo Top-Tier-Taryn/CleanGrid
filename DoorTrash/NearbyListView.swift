@@ -50,13 +50,18 @@ private struct NearbyReportCard: View {
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
 
-                Button("Claim Cleanup") { }
-                    .font(.subheadline.bold())
-                    .foregroundStyle(.white)
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 9)
-                    .background(.green)
-                    .clipShape(RoundedRectangle(cornerRadius: 10))
+                NavigationLink {
+                    ClaimPickupView(report: report)
+                } label: {
+                    Text("Claim Pickup")
+                        .font(.subheadline.bold())
+                        .foregroundStyle(.white)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 9)
+                        .background(.green)
+                        .clipShape(RoundedRectangle(cornerRadius: 10))
+                }
+                .buttonStyle(.plain)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
         }
