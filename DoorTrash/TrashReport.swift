@@ -21,6 +21,7 @@ struct TrashReport: Identifiable, Decodable {
     let longitude: Double
     let timeReported: String
     let priority: TrashPriority
+    let title: String
     let description: String
     let imageFilename: String
 

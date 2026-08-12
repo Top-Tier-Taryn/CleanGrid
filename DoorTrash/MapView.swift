@@ -11,7 +11,7 @@ struct MapView: View {
         Map(position: $cameraPosition) {
             ForEach(reports) { report in
                 Annotation(
-                    report.description,
+                    report.title,
                     coordinate: CLLocationCoordinate2D(
                         latitude: report.latitude,
                         longitude: report.longitude
